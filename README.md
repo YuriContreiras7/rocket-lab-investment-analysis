@@ -1,21 +1,30 @@
-# Rocket Lab Investment Analysis
+# Rocket Lab Financial & Strategic Analysis
 
-An MBA group case evaluating Rocket Lab (NASDAQ: RKLB) for a hypothetical $500 million space-sector fund. The report combines a review of the company’s strategy and market position in 2026 with a financial analysis covering FY2023–FY2025.
+An MBA investment case evaluating Rocket Lab (NASDAQ: RKLB) for a hypothetical $500 million space-sector fund.
 
-## Findings
+## My contribution
 
-- **Profitability.** Gross margin rose from 21.02% in 2023 to 34.43% in 2025, while the company recorded a $228.8 million operating loss in 2025.
-- **Liquidity and leverage.** The 2025 quick ratio reached 3.16×, and debt-to-equity fell to 0.09×. Operating interest coverage remained negative.
-- **Efficiency.** In 2025, Rocket Lab generated $0.34 in sales per dollar of average assets, versus $0.39 for Redwire.
-- **Valuation.** The year-end common-share price-to-sales ratio rose from 11.05× in 2023 to 63.01× in 2025.
+I independently completed **Part Two**, the FY2023–FY2025 financial analysis, and built the Excel workbook. I calculated profitability, liquidity, leverage, efficiency, and valuation ratios, benchmarked asset turnover against Redwire, and documented the calculations and sources. I also assembled the final report.
 
-The group recommended a hypothetical **$25 million investment (5% of the fund)**, with the remaining **$475 million** reserved for other investments in the space sector. The group would reconsider the position after Neutron demonstrates reliable flights and Rocket Lab sustains positive free cash flow.
+Martyna and Melissa prepared **Part One**, which reviews Rocket Lab’s strategy and 2026 market position. The investment recommendation was a group conclusion.
+
+## Financial findings
+
+| Measure | FY2023 | FY2024 | FY2025 |
+| --- | ---: | ---: | ---: |
+| Gross margin | 21.02% | 26.63% | 34.43% |
+| Operating margin | −72.74% | −43.51% | −38.03% |
+| Quick ratio | 1.25× | 1.34× | 3.16× |
+| Debt-to-equity | 0.19× | 1.05× | 0.09× |
+| Price-to-sales | 11.05× | 29.45× | 63.01× |
+
+Gross margin improved and liquidity strengthened, while operating losses persisted. By year-end 2025, investors were paying considerably more for each dollar of revenue.
+
+## Investment recommendation
+
+The group recommended investing **$25 million (5% of the fund)** and reserving **$475 million** for other space-sector opportunities. The position size reflects the potential of Rocket Lab’s launch and spacecraft businesses alongside its high valuation, the Neutron delay, and negative free cash flow.
 
 ## Project files
 
-- [Investment report (PDF)](Rocket%20Lab%20.pdf) — strategy, financial analysis, investment recommendation, and references.
-- [Financial analysis (Excel)](Excel%20Analysis.xlsx) — inputs, formulas, and a peer comparison.
-
-## Contributions
-
-Yuri Contreiras prepared Part Two, the financial analysis and Excel workbook. Martyna and Melissa prepared Part One, the review of strategy and market position. The recommendation is the group’s conclusion.
+- [Investment report (PDF)](Rocket%20Lab%20.pdf) — strategy, financial analysis, recommendation, and sources.
+- [Financial analysis (Excel)](Excel%20Analysis.xlsx) — source inputs, editable formulas, annual ratios, and peer comparison.
